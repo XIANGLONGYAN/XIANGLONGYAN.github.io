@@ -118,9 +118,7 @@ Kaicheng Yang, Xun Zhang, Haotong Qin, Yucheng Lin, Kaisen Yang, **<u>Xianglong 
 - *2020.09 - 2023.06*, High School, [The Experimental High School Attached to Beijing Normal University](https://www.sdsz.com.cn/), Beijing, China.
 
 # 🤝 Academic Service
-- Reviewer, ICLR 2026
-- Reviewer, NeurIPS 2026
-- Reviewer, ICLR 2027
-- *2026*: Challenge co-organizer at the [NTIRE 2026 Workshop](https://www.cvlai.net/ntire/2026/) (CVPR 2026):
-  - [Image Super-Resolution (×4) Challenge](https://ntire-sr.github.io/2026/) ([report](https://arxiv.org/abs/2604.14558))
-  - [Remote Sensing Infrared Image Super-Resolution Challenge](https://github.com/Kai-Liu001/NTIRE2026_infraredSR) ([report](https://arxiv.org/abs/2604.21312))
+- **Conference Reviewer**: ICLR 2026, NeurIPS 2026, ICLR 2027
+- **Challenge Co-organizer**, [NTIRE 2026 Workshop](https://www.cvlai.net/ntire/2026/) @ CVPR 2026:
+  - Image Super-Resolution (×4) Challenge — [website](https://ntire-sr.github.io/2026/) / [report](https://arxiv.org/abs/2604.14558)
+  - Remote Sensing Infrared Image Super-Resolution Challenge — [website](https://github.com/Kai-Liu001/NTIRE2026_infraredSR) / [report](https://arxiv.org/abs/2604.21312)
