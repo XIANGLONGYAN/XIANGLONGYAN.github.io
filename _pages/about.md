@@ -27,6 +27,7 @@ I am always open to collaborations and academic discussions. Feel free to reach 
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Our paper [SAGE](https://arxiv.org/abs/2610.14745) has been accepted to ICLR 2027!
 - *2026.09*: &nbsp;🎉🎉 Our paper [D²Quant](https://arxiv.org/abs/2602.02546) has been accepted to NeurIPS 2026!
 - *2026.09*: &nbsp;🎉🎉 I was awarded the SenseTime Scholarship (30 recipients nationwide each year)!
 - *2026.03*: &nbsp;🎉🎉 We released [Awesome Visual Autoregressive Modeling](https://github.com/XIANGLONGYAN/Awesome-Visual-Autoregressive-Modeling), a curated list of 60+ papers on the VAR paradigm!
@@ -35,6 +36,19 @@ I am always open to collaborations and academic discussions. Feel free to reach 
 - *2025.01*: &nbsp;🎉🎉 Our paper ARB-LLM has been accepted to ICLR 2025!
 
 # 📝 Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/sage.png' alt="Overview of SAGE vector quantization" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[SAGE: Pushing 2-Bit Vector-Quantized LLMs toward Real-World Usability](https://arxiv.org/abs/2610.14745)
+
+**<u>Xianglong Yan</u>**, Zenan Wu, Kewei Zhang, Kaicheng Yang, Yulun Zhang
+
+[**Code**](https://github.com/Zincwolf/sage)
+
+- **TL;DR**: SAGE groups weight channels by energy and adapts the bit allocation between direction and radius for each weight matrix.
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/d2quant.png' alt="D²Quant framework" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
