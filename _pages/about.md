@@ -42,9 +42,7 @@ I am always open to collaborations and academic discussions. Feel free to reach 
 
 [SAGE: Pushing 2-Bit Vector-Quantized LLMs toward Real-World Usability](https://arxiv.org/abs/2610.14745)
 
-**<u>Xianglong Yan</u>**<sup>†</sup>, Zenan Wu<sup>†</sup>, Kewei Zhang, Kaicheng Yang, Yulun Zhang
-
-<small>† Equal contribution.</small>
+**<u>Xianglong Yan</u>**<sup>*</sup>, Zenan Wu<sup>*</sup>, Kewei Zhang, Kaicheng Yang, Yulun Zhang<sup>†</sup>
 
 [**Code**](https://github.com/Zincwolf/sage)
 
@@ -57,7 +55,7 @@ I am always open to collaborations and academic discussions. Feel free to reach 
 
 [D²Quant: Accurate Low-bit Post-Training Weight Quantization for LLMs](https://arxiv.org/abs/2602.02546)
 
-**<u>Xianglong Yan</u>**<sup>†</sup>, Chengzhu Bao<sup>†</sup>, Zhiteng Li, Tianao Zhang, Shaoqiu Zhang, Ruobing Xie, Xingwu Sun, Yulun Zhang
+**<u>Xianglong Yan</u>**<sup>*</sup>, Chengzhu Bao<sup>*</sup>, Zhiteng Li, Tianao Zhang, Shaoqiu Zhang, Ruobing Xie, Xingwu Sun, Yulun Zhang<sup>†</sup>
 
 [**Code**](https://github.com/XIANGLONGYAN/D2Quant)
 
@@ -70,7 +68,7 @@ I am always open to collaborations and academic discussions. Feel free to reach 
 
 [PT²-LLM: Post-Training Ternarization for Large Language Models](https://arxiv.org/abs/2510.03267)
 
-**<u>Xianglong Yan</u>**<sup>†</sup>, Chengzhu Bao<sup>†</sup>, Zhiteng Li, Tianao Zhang, Kaicheng Yang, Haotong Qin, Ruobing Xie, Xingwu Sun, Yulun Zhang<sup>*</sup>  
+**<u>Xianglong Yan</u>**<sup>*</sup>, Chengzhu Bao<sup>*</sup>, Zhiteng Li, Tianao Zhang, Kaicheng Yang, Haotong Qin, Ruobing Xie, Xingwu Sun, Yulun Zhang<sup>†</sup>
 
 [**Code**](https://github.com/XIANGLONGYAN/PT2-LLM)
 
@@ -83,7 +81,7 @@ I am always open to collaborations and academic discussions. Feel free to reach 
 
 [ARB-LLM: Alternating Refined Binarizations for Large Language Models](https://arxiv.org/abs/2410.03129)
 
-Zhiteng Li<sup>†</sup>, **<u>Xianglong Yan</u>**<sup>†</sup>, Tianao Zhang, Haotong Qin, Dong Xie, Jiang Tian, Zhongchao Shi, Linghe Kong<sup>*</sup>, Yulun Zhang<sup>*</sup>, Xiaokang Yang
+Zhiteng Li<sup>*</sup>, **<u>Xianglong Yan</u>**<sup>*</sup>, Tianao Zhang, Haotong Qin, Dong Xie, Jiang Tian, Zhongchao Shi, Linghe Kong<sup>†</sup>, Yulun Zhang<sup>†</sup>, Xiaokang Yang
 
 [**Code**](https://github.com/ZHITENGLI/ARB-LLM)
 
@@ -97,7 +95,7 @@ Zhiteng Li<sup>†</sup>, **<u>Xianglong Yan</u>**<sup>†</sup>, Tianao Zhang, 
 
 [Quant-dLLM: Post-Training Extreme Low-Bit Quantization for Diffusion Large Language Models](https://arxiv.org/abs/2510.03274)
 
-Tianao Zhang<sup>†</sup>, Zhiteng Li<sup>†</sup>, **<u>Xianglong Yan</u>**, Haotong Qin, Yong Guo, Yulun Zhang<sup>*</sup>
+Tianao Zhang<sup>*</sup>, Zhiteng Li<sup>*</sup>, **<u>Xianglong Yan</u>**, Haotong Qin, Yong Guo, Yulun Zhang<sup>†</sup>
 
 [**Code**](https://github.com/ZTA2785/Quant-dLLM)
 
@@ -110,7 +108,7 @@ Tianao Zhang<sup>†</sup>, Zhiteng Li<sup>†</sup>, **<u>Xianglong Yan</u>**, 
 
 [RobuQ: Pushing DiTs to W1.58A2 via Robust Activation Quantization](https://arxiv.org/abs/2509.23582)
 
-Kaicheng Yang, Xun Zhang, Haotong Qin, Yucheng Lin, Kaisen Yang, **<u>Xianglong Yan</u>**, Yulun Zhang
+Kaicheng Yang<sup>*</sup>, Xun Zhang<sup>*</sup>, Haotong Qin, Yucheng Lin, Kaisen Yang, **<u>Xianglong Yan</u>**, Yulun Zhang<sup>†</sup>
 
 [**Code**](https://github.com/racoonykc/RobuQ)
 
