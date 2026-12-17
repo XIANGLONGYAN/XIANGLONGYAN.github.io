@@ -37,7 +37,7 @@ I am always open to collaborations and academic discussions. Feel free to reach 
 
 # 📝 Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/sage.png' alt="Overview of SAGE vector quantization" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/sage-method-overview.png' alt="Overview of SAGE vector quantization" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [SAGE: Pushing 2-Bit Vector-Quantized LLMs toward Real-World Usability](https://arxiv.org/abs/2610.14745)
