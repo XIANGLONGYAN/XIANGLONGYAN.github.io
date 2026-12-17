@@ -42,7 +42,9 @@ I am always open to collaborations and academic discussions. Feel free to reach 
 
 [SAGE: Pushing 2-Bit Vector-Quantized LLMs toward Real-World Usability](https://arxiv.org/abs/2610.14745)
 
-**<u>Xianglong Yan</u>**, Zenan Wu, Kewei Zhang, Kaicheng Yang, Yulun Zhang
+**<u>Xianglong Yan</u>**<sup>†</sup>, Zenan Wu<sup>†</sup>, Kewei Zhang, Kaicheng Yang, Yulun Zhang
+
+<small>† Equal contribution.</small>
 
 [**Code**](https://github.com/Zincwolf/sage)
 
